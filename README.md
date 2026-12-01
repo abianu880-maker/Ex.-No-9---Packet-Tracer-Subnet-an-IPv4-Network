@@ -94,13 +94,15 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on CustomerRouter<br>
-<img width="1920" height="1080" alt="Screenshot (670)" src="https://github.com/user-attachments/assets/108ca2da-23ad-4125-8449-14aa52291499" />
+<img width="1920" height="1080" alt="Screenshot (672)" src="https://github.com/user-attachments/assets/d7533537-d4fd-4e0b-816d-e7bd5e8bd3a7" />
+
+
 
 •	show ip route<br>
-<img width="1920" height="1080" alt="Screenshot (661)" src="https://github.com/user-attachments/assets/64b1e684-b38a-4b9a-a014-40969f5eb670" />
-<img width="1920" height="1080" alt="Screenshot (662)" src="https://github.com/user-attachments/assets/7c27f9ab-152b-4b7f-abb5-9dad5681654b" />
+
 <img width="1920" height="1080" alt="Screenshot (665)" src="https://github.com/user-attachments/assets/939514fd-a966-4ce7-b82c-04dfa3867d27" />
 <img width="1920" height="1080" alt="Screenshot (666)" src="https://github.com/user-attachments/assets/d4406690-d460-4a7f-a7cc-595b4a89f342" />
+
 
 •	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
 <img width="1920" height="1080" alt="Screenshot (671)" src="https://github.com/user-attachments/assets/65502db0-6fd2-4d00-93c0-4bd5bf071571" />
