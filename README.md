@@ -1,5 +1,5 @@
 # Ex. No: 9 - Packet Tracer: Subnet an IPv4 Network
-# Date: ___________
+# Date: 1.12.2026
 ________________________________________ <br>
 # Objective
 Design, configure, and verify an IPv4 subnetting scheme in Cisco Packet Tracer.<br>
@@ -94,8 +94,18 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on CustomerRouter<br>
+<img width="1920" height="1080" alt="Screenshot (670)" src="https://github.com/user-attachments/assets/108ca2da-23ad-4125-8449-14aa52291499" />
+
 •	show ip route<br>
+<img width="1920" height="1080" alt="Screenshot (661)" src="https://github.com/user-attachments/assets/64b1e684-b38a-4b9a-a014-40969f5eb670" />
+<img width="1920" height="1080" alt="Screenshot (662)" src="https://github.com/user-attachments/assets/7c27f9ab-152b-4b7f-abb5-9dad5681654b" />
+<img width="1920" height="1080" alt="Screenshot (665)" src="https://github.com/user-attachments/assets/939514fd-a966-4ce7-b82c-04dfa3867d27" />
+<img width="1920" height="1080" alt="Screenshot (666)" src="https://github.com/user-attachments/assets/d4406690-d460-4a7f-a7cc-595b4a89f342" />
+
 •	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
+<img width="1920" height="1080" alt="Screenshot (668)" src="https://github.com/user-attachments/assets/db5964ab-b5de-43af-91c3-bbc811719619" />
+<img width="1920" height="1080" alt="Screenshot (667)" src="https://github.com/user-attachments/assets/2023b282-138b-46a5-a406-3a815097a476" />
+
 ________________________________________<br>
 # Result
 The IPv4 subnetting scheme was successfully designed and implemented. Router, switches, and PCs were configured with correct addressing. Connectivity within LANs, across subnets, and to ISP devices was verified using ping and show commands.<br>
