@@ -103,7 +103,8 @@ ________________________________________<br>
 <img width="1920" height="1080" alt="Screenshot (666)" src="https://github.com/user-attachments/assets/d4406690-d460-4a7f-a7cc-595b4a89f342" />
 
 •	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
-<img width="1920" height="1080" alt="Screenshot (668)" src="https://github.com/user-attachments/assets/db5964ab-b5de-43af-91c3-bbc811719619" />
+<img width="1920" height="1080" alt="Screenshot (671)" src="https://github.com/user-attachments/assets/65502db0-6fd2-4d00-93c0-4bd5bf071571" />
+
 <img width="1920" height="1080" alt="Screenshot (667)" src="https://github.com/user-attachments/assets/2023b282-138b-46a5-a406-3a815097a476" />
 
 ________________________________________<br>
